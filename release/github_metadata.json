@@ -1,6 +1,6 @@
 {
   "name": "gnss-jamming-config-selection",
-  "description": "Resource-aware GNSS jamming detector selection: event-level replay, Docker CPU/RAM measurements, audited IGASPIN transfer and reproducibility guides. Data and weights excluded.",
+  "description": "GNSS jamming detector configuration selection: native UBX/SBF C/N0 adapters, event-level evaluation and Docker CPU/RAM sensitivity. Code and aggregate results; no data or weights.",
   "visibility": "public",
-  "version": "1.0.1"
+  "version": "1.1.0"
 }

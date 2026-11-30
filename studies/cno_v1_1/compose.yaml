@@ -1,0 +1,32 @@
+name: gnss-cno-v110
+x-runtime: &runtime
+  image: ${CNO_IMAGE:-gnss-cno:1.1.0}
+  platform: linux/arm64
+  network_mode: none
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+  tmpfs: ['/tmp:rw,nosuid,size=64m']
+  environment: {PYTHONPATH: /base/src, OMP_NUM_THREADS: '1', OPENBLAS_NUM_THREADS: '1', MKL_NUM_THREADS: '1'}
+  entrypoint: [python, /work/replay.py]
+  volumes:
+    - ${STUDY_ROOT:?required}:/work:ro
+    - ${CNO_RUN_ROOT:?required}/inputs:/inputs:ro
+    - ${RUN_DIR:?required}:/outputs
+    - ${RUN_DIR}:/spec:ro
+    - ${MODEL_ROOT:?required}:/models:ro
+    - ${DECODER_ROOT:?required}:/decoder:ro
+    - ${BASE_ROOT:?required}:/base:ro
+    - replay_ipc:/ipc
+services:
+  detector:
+    <<: *runtime
+    cpus: ${DETECTOR_CPUS:-1.0}
+    mem_limit: ${DETECTOR_MEMORY_MIB:-512}m
+    memswap_limit: ${DETECTOR_MEMORY_MIB:-512}m
+    command: [detector]
+  driver:
+    <<: *runtime
+    command: [driver]
+volumes:
+  replay_ipc: {}

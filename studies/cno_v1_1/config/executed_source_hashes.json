@@ -1,0 +1,13 @@
+{
+  "files": {
+    "studies/cno_v1_1/pipeline.py": "734f605b4fb28e88caf311e820f5bcbb8c0651332c8777b2f0623b569798815d",
+    "studies/cno_v1_1/replay.py": "d1337de8abfe41f10d721d83d9b91b496de5f766cf185a76acfc2cd0f527025a",
+    "studies/cno_v1_1/decoder/signal_decoder.py": "d7b0228d90a140fd27de9a5fac84c686b79fd4c5b5c4b2615ac0d3010f1ffb52",
+    "studies/cno_v1_1/decoder/f1_features.py": "954cbc14f07c96d9a7ee52dd6fab162b529eafe8115d7df2547834fb66c1b1ce",
+    "src/gnss_jamming/core.py": "a724a95d310710508f3d2fb8600d7a012acce9228497b0432d85fe99f0b8147d"
+  },
+  "pipeline_and_replay": "byte-exact measured source",
+  "orchestrator": "portable adaptation; not byte-identical original controller",
+  "fitted_weights_distributed": false,
+  "measured_image_id": "sha256:eda35b3de2ca15569ace2a8e6eb59dc999e945e2f6fa6cfeb14d422c1f9302d5"
+}

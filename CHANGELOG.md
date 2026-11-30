@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.1.0 - 2026-11-30
+
+- Add native UBX NAV-SIG/SBF MeasEpoch decoding and causal three-feature C/N0 pipeline.
+- Publish aggregate results for 100 measured runs: five static recordings, five methods, four CPU quotas at 512 MiB.
+- Add acquisition/hash manifests, training-window specifications, portable preparation/training/controller tools, Compose profiles and data-free table reconstruction.
+- Keep the noise/eph v1.0.1 study separate. The C/N0 models are newly trained; they are not an independent test of the old weights.
+- Exclude all recordings, native message streams, feature rows, scores/traces, fitted models, encoder statistics, provider documents, correspondence and local paths.
+
+The working study had historical local directory labels v1_2_0. Public release numbering is 1.1.0; neither measurements nor their identities were changed.
+
+
 ## 1.0.1 — 5 November 2026
 
 Public release packaging update: refreshed README, publication status, citation/package metadata and file hashes; removed references to excluded exploratory data sources from the current documentation and evidence notes. Scientific code, frozen inputs and all aggregate results are unchanged from v1.0.0. The public history and release tags were rebuilt on 5 November 2026; cite the current tag and commit. Repository visibility is public; no dataset redistribution or code reuse licence is added.

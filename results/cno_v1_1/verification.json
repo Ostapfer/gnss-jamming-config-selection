@@ -1,0 +1,521 @@
+{
+  "status": "PASS",
+  "planned": 100,
+  "complete_admissible_trials": 100,
+  "frame_messages_total": 70060,
+  "infrastructure_failures": 0,
+  "source_max_lateness_ms": 28.707462,
+  "scheduled_release_deadline_misses_1s": 0,
+  "max_release_to_ready_ms": 342.84135799998694,
+  "max_software_e2e_ms": 337.990584,
+  "max_queue_depth": 1,
+  "confirmation_variants": 300,
+  "primary_fsm_exact_event_reproductions": 100,
+  "cpu_event_invariant_pairs": 25,
+  "independent_clean_seconds": 347,
+  "clean_exposure_not_multiplied_by_replays": true,
+  "physical_RF_truth_verified": false,
+  "functional_PASS_not_inferred_from_technical_PASS": true,
+  "checks": [
+    {
+      "trial": "001_RULE_PAIRED_DROP_cpu1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "002_F1M6_DT_p1_cpu1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "003_F1M6_KNN_p1_cpu1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "004_F1M6_SVM_p1_cpu1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "005_F1M6_RF_p1_cpu1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "006_RULE_PAIRED_DROP_cpu1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "007_F1M6_DT_p1_cpu1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "008_F1M6_KNN_p1_cpu1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "009_F1M6_SVM_p1_cpu1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "010_F1M6_RF_p1_cpu1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "011_RULE_PAIRED_DROP_cpu1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "012_F1M6_DT_p1_cpu1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "013_F1M6_KNN_p1_cpu1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "014_F1M6_SVM_p1_cpu1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "015_F1M6_RF_p1_cpu1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "016_RULE_PAIRED_DROP_cpu1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "017_F1M6_DT_p1_cpu1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "018_F1M6_KNN_p1_cpu1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "019_F1M6_SVM_p1_cpu1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "020_F1M6_RF_p1_cpu1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "021_RULE_PAIRED_DROP_cpu1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "022_F1M6_DT_p1_cpu1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "023_F1M6_KNN_p1_cpu1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "024_F1M6_SVM_p1_cpu1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "025_F1M6_RF_p1_cpu1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "026_RULE_PAIRED_DROP_cpu0p5",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "027_F1M6_DT_p1_cpu0p5",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "028_F1M6_KNN_p1_cpu0p5",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "029_F1M6_SVM_p1_cpu0p5",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "030_F1M6_RF_p1_cpu0p5",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "031_RULE_PAIRED_DROP_cpu0p5",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "032_F1M6_DT_p1_cpu0p5",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "033_F1M6_KNN_p1_cpu0p5",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "034_F1M6_SVM_p1_cpu0p5",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "035_F1M6_RF_p1_cpu0p5",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "036_RULE_PAIRED_DROP_cpu0p5",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "037_F1M6_DT_p1_cpu0p5",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "038_F1M6_KNN_p1_cpu0p5",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "039_F1M6_SVM_p1_cpu0p5",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "040_F1M6_RF_p1_cpu0p5",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "041_RULE_PAIRED_DROP_cpu0p5",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "042_F1M6_DT_p1_cpu0p5",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "043_F1M6_KNN_p1_cpu0p5",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "044_F1M6_SVM_p1_cpu0p5",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "045_F1M6_RF_p1_cpu0p5",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "046_RULE_PAIRED_DROP_cpu0p5",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "047_F1M6_DT_p1_cpu0p5",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "048_F1M6_KNN_p1_cpu0p5",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "049_F1M6_SVM_p1_cpu0p5",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "050_F1M6_RF_p1_cpu0p5",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "051_RULE_PAIRED_DROP_cpu0p25",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "052_F1M6_DT_p1_cpu0p25",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "053_F1M6_KNN_p1_cpu0p25",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "054_F1M6_SVM_p1_cpu0p25",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "055_F1M6_RF_p1_cpu0p25",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "056_RULE_PAIRED_DROP_cpu0p25",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "057_F1M6_DT_p1_cpu0p25",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "058_F1M6_KNN_p1_cpu0p25",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "059_F1M6_SVM_p1_cpu0p25",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "060_F1M6_RF_p1_cpu0p25",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "061_RULE_PAIRED_DROP_cpu0p25",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "062_F1M6_DT_p1_cpu0p25",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "063_F1M6_KNN_p1_cpu0p25",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "064_F1M6_SVM_p1_cpu0p25",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "065_F1M6_RF_p1_cpu0p25",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "066_RULE_PAIRED_DROP_cpu0p25",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "067_F1M6_DT_p1_cpu0p25",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "068_F1M6_KNN_p1_cpu0p25",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "069_F1M6_SVM_p1_cpu0p25",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "070_F1M6_RF_p1_cpu0p25",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "071_RULE_PAIRED_DROP_cpu0p25",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "072_F1M6_DT_p1_cpu0p25",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "073_F1M6_KNN_p1_cpu0p25",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "074_F1M6_SVM_p1_cpu0p25",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "075_F1M6_RF_p1_cpu0p25",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "076_RULE_PAIRED_DROP_cpu0p1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "077_F1M6_DT_p1_cpu0p1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "078_F1M6_KNN_p1_cpu0p1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "079_F1M6_SVM_p1_cpu0p1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "080_F1M6_RF_p1_cpu0p1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "081_RULE_PAIRED_DROP_cpu0p1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "082_F1M6_DT_p1_cpu0p1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "083_F1M6_KNN_p1_cpu0p1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "084_F1M6_SVM_p1_cpu0p1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "085_F1M6_RF_p1_cpu0p1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "086_RULE_PAIRED_DROP_cpu0p1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "087_F1M6_DT_p1_cpu0p1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "088_F1M6_KNN_p1_cpu0p1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "089_F1M6_SVM_p1_cpu0p1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "090_F1M6_RF_p1_cpu0p1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "091_RULE_PAIRED_DROP_cpu0p1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "092_F1M6_DT_p1_cpu0p1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "093_F1M6_KNN_p1_cpu0p1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "094_F1M6_SVM_p1_cpu0p1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "095_F1M6_RF_p1_cpu0p1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "096_RULE_PAIRED_DROP_cpu0p1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "097_F1M6_DT_p1_cpu0p1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "098_F1M6_KNN_p1_cpu0p1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "099_F1M6_SVM_p1_cpu0p1",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "trial": "100_F1M6_RF_p1_cpu0p1",
+      "passed": true,
+      "failures": []
+    }
+  ]
+}

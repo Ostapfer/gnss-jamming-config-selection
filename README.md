@@ -1,8 +1,21 @@
 # Resource-aware GNSS jamming detector selection
 
-Final article code snapshot **v1.0.1 · 5 November 2026**. Python research code for selecting configurations from a finite detector library using event deadlines, false-alarm events and measured computational resources. A configuration includes its input adapter, features, calibration, fitted model, thresholds, confirmation/recovery rules and execution platform.
+Research release **v1.1.0 · 30 November 2026**. Python research code for selecting configurations from a finite detector library using event deadlines, false-alarm events and measured computational resources. A configuration includes its input adapter, features, calibration, fitted model, thresholds, confirmation/recovery rules and execution platform.
 
-## Results included in this version
+## New in v1.1.0
+
+A separate native-message C/N0 study adds UBX NAV-SIG and Septentrio SBF MeasEpoch adapters, three causal GPS L1 C/A features, five frozen methods and a 100-case CPU-quota experiment. The earlier noise/eph study remains available below and in tag `v1.0.1`.
+
+- [C/N0 reproduction guide](studies/cno_v1_1/README.md)
+- [New results and interpretation](results/cno_v1_1/README.md)
+- [Dataset acquisition and feature contract](studies/cno_v1_1/DATA.md)
+- [Version changes](CHANGELOG.md)
+
+All **100 measured runs completed and passed source-timing checks**. Two FGI PRN intervals produced new confirmations about 1.6-1.7 s after organizer-log references; the sweep interval had no fresh confirmation because paired features were unavailable. The separate expected-clean recording had zero events over 347 post-calibration seconds. The chirp alarm preceded its provider reference and is not credited as a new post-reference detection.
+
+These are static receiver recordings, not UAV flights. Models were newly fitted on one separate CW recording. Test files were excluded from fitting but inspected beforehand. CPU quotas measure resource sensitivity on the tested host; they do not emulate a named UAV processor. Native decoding is included in the new software timing and excluded from the earlier IGASPIN replay boundary, so timings are not directly comparable.
+
+## Earlier noise/eph results retained from v1.0.1
 
 | Experiment | Completed | Source-schedule-valid | Interpretation |
 |---|---:|---:|---|

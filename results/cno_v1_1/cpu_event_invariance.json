@@ -1,0 +1,127 @@
+[
+  {
+    "recording": "JT25_1.3.10_J_L1",
+    "candidate": "RULE_PAIRED_DROP",
+    "identical_event_lists_across_4_cpu_limits": true
+  },
+  {
+    "recording": "JT25_1.3.10_J_L1",
+    "candidate": "F1M6_DT_p1",
+    "identical_event_lists_across_4_cpu_limits": true
+  },
+  {
+    "recording": "JT25_1.3.10_J_L1",
+    "candidate": "F1M6_KNN_p1",
+    "identical_event_lists_across_4_cpu_limits": true
+  },
+  {
+    "recording": "JT25_1.3.10_J_L1",
+    "candidate": "F1M6_SVM_p1",
+    "identical_event_lists_across_4_cpu_limits": true
+  },
+  {
+    "recording": "JT25_1.3.10_J_L1",
+    "candidate": "F1M6_RF_p1",
+    "identical_event_lists_across_4_cpu_limits": true
+  },
+  {
+    "recording": "JT25_1.4.5_J_L1",
+    "candidate": "RULE_PAIRED_DROP",
+    "identical_event_lists_across_4_cpu_limits": true
+  },
+  {
+    "recording": "JT25_1.4.5_J_L1",
+    "candidate": "F1M6_DT_p1",
+    "identical_event_lists_across_4_cpu_limits": true
+  },
+  {
+    "recording": "JT25_1.4.5_J_L1",
+    "candidate": "F1M6_KNN_p1",
+    "identical_event_lists_across_4_cpu_limits": true
+  },
+  {
+    "recording": "JT25_1.4.5_J_L1",
+    "candidate": "F1M6_SVM_p1",
+    "identical_event_lists_across_4_cpu_limits": true
+  },
+  {
+    "recording": "JT25_1.4.5_J_L1",
+    "candidate": "F1M6_RF_p1",
+    "identical_event_lists_across_4_cpu_limits": true
+  },
+  {
+    "recording": "JT25_1.4.6_J_MF",
+    "candidate": "RULE_PAIRED_DROP",
+    "identical_event_lists_across_4_cpu_limits": true
+  },
+  {
+    "recording": "JT25_1.4.6_J_MF",
+    "candidate": "F1M6_DT_p1",
+    "identical_event_lists_across_4_cpu_limits": true
+  },
+  {
+    "recording": "JT25_1.4.6_J_MF",
+    "candidate": "F1M6_KNN_p1",
+    "identical_event_lists_across_4_cpu_limits": true
+  },
+  {
+    "recording": "JT25_1.4.6_J_MF",
+    "candidate": "F1M6_SVM_p1",
+    "identical_event_lists_across_4_cpu_limits": true
+  },
+  {
+    "recording": "JT25_1.4.6_J_MF",
+    "candidate": "F1M6_RF_p1",
+    "identical_event_lists_across_4_cpu_limits": true
+  },
+  {
+    "recording": "COM13___9600_231129_141846.ubx",
+    "candidate": "RULE_PAIRED_DROP",
+    "identical_event_lists_across_4_cpu_limits": true
+  },
+  {
+    "recording": "COM13___9600_231129_141846.ubx",
+    "candidate": "F1M6_DT_p1",
+    "identical_event_lists_across_4_cpu_limits": true
+  },
+  {
+    "recording": "COM13___9600_231129_141846.ubx",
+    "candidate": "F1M6_KNN_p1",
+    "identical_event_lists_across_4_cpu_limits": true
+  },
+  {
+    "recording": "COM13___9600_231129_141846.ubx",
+    "candidate": "F1M6_SVM_p1",
+    "identical_event_lists_across_4_cpu_limits": true
+  },
+  {
+    "recording": "COM13___9600_231129_141846.ubx",
+    "candidate": "F1M6_RF_p1",
+    "identical_event_lists_across_4_cpu_limits": true
+  },
+  {
+    "recording": "COM13___9600_231207_121012.ubx",
+    "candidate": "RULE_PAIRED_DROP",
+    "identical_event_lists_across_4_cpu_limits": true
+  },
+  {
+    "recording": "COM13___9600_231207_121012.ubx",
+    "candidate": "F1M6_DT_p1",
+    "identical_event_lists_across_4_cpu_limits": true
+  },
+  {
+    "recording": "COM13___9600_231207_121012.ubx",
+    "candidate": "F1M6_KNN_p1",
+    "identical_event_lists_across_4_cpu_limits": true
+  },
+  {
+    "recording": "COM13___9600_231207_121012.ubx",
+    "candidate": "F1M6_SVM_p1",
+    "identical_event_lists_across_4_cpu_limits": true
+  },
+  {
+    "recording": "COM13___9600_231207_121012.ubx",
+    "candidate": "F1M6_RF_p1",
+    "identical_event_lists_across_4_cpu_limits": true
+  }
+]

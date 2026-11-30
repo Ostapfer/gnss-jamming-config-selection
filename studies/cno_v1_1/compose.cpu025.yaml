@@ -1,0 +1,5 @@
+services:
+  detector:
+    cpus: 0.25
+    mem_limit: 512m
+    memswap_limit: 512m

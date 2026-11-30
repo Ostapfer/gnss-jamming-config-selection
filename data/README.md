@@ -52,3 +52,7 @@ Docker profiles and the historical measurement boundary are described in [docker
 Record source/version, terms, hashes, receiver, campaign/day/session/episode hierarchy, units, sampling/gaps, clean calibration, onset/end evidence, uncertainty and evaluation role. Admit only compatible feature sets. Validate the adapter before using a new source. More rows or technical repeats are not additional independent sessions.
 
 Only aggregate scientific outputs are retained in this release. Receiver calibration values and telemetry plots omitted during publication cleanup are preserved in the private research archive. The full feature-level diagnostic traces and trained artifacts must be rebuilt locally from separately obtained inputs.
+
+## Native C/N0 extension (v1.1.0)
+
+Six separately acquired recordings are described in [the C/N0 acquisition guide](../studies/cno_v1_1/DATA.md). No data or fitted weights are shipped. The previous noise/eph sources above retain their original experiment role.

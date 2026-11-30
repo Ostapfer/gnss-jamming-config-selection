@@ -5,8 +5,8 @@ import re
 import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
-FORBIDDEN = {'.pdf', '.docx', '.doc', '.eml', '.msg', '.ubx', '.ulg', '.bag', '.pcap', '.pcapng', '.xlsx', '.xls', '.zip', '.gz', '.tgz', '.7z', '.rar', '.parquet', '.arrow', '.npy', '.npz', '.h5', '.hdf5', '.pkl', '.joblib', '.onnx', '.pt', '.pth', '.ckpt', '.bin', '.iq', '.sigmf-data'}
-PREFIXES = ('data/raw/', 'data/derived/', 'data/external/', 'data/private/', 'experiments/models/', 'docker/artifacts/', 'integrations/', '.agents/')
+FORBIDDEN = {'.pdf', '.docx', '.doc', '.eml', '.msg', '.ubx', '.ulg', '.bag', '.pcap', '.pcapng', '.xlsx', '.xls', '.zip', '.gz', '.tgz', '.7z', '.rar', '.parquet', '.arrow', '.npy', '.npz', '.h5', '.hdf5', '.pkl', '.joblib', '.onnx', '.pt', '.pth', '.ckpt', '.bin', '.iq', '.sigmf-data', '.sbf', '.jsonl', '.ndjson'}
+PREFIXES = ('data/raw/', 'data/derived/', 'data/external/', 'data/private/', 'experiments/models/', 'studies/cno_v1_1/local/', 'studies/cno_v1_1/models/', 'studies/cno_v1_1/inputs/', 'studies/cno_v1_1/runs/', 'docker/artifacts/', 'integrations/', '.agents/')
 
 def main():
     proc = subprocess.run(['git', 'ls-files', '-z'], cwd=ROOT, capture_output=True, check=True)
@@ -14,7 +14,7 @@ def main():
     failures = []
     for name in names:
         p = ROOT / name
-        if p.suffix.lower() in FORBIDDEN or name.startswith(PREFIXES) or '/incoming/' in name or p.name in {'.env', '.env.local', 'local_paths.json'}:
+        if (p.suffix.lower() in FORBIDDEN and name != 'results/tables/realtime_runs.jsonl') or name.startswith(PREFIXES) or '/incoming/' in name or p.name in {'.env', '.env.local', 'local_paths.json'}:
             failures.append(name + ': private/data/model file type or location')
         if p.suffix.lower() == '.csv' and not (name == 'data/manifest.csv' or name.startswith(('results/', 'validation/'))):
             failures.append(name + ': CSV outside metadata/aggregate allow-list')
@@ -25,7 +25,7 @@ def main():
             import csv
             with p.open(newline='') as stream:
                 header = set(next(csv.reader(stream), []))
-            if header & {'noise_per_ms', 'noisePerMS', 'eph', 'epv', 'hAcc', 'vAcc', 'lat', 'lon', 'latitude', 'longitude'}:
+            if header & {'noise_per_ms', 'noisePerMS', 'eph', 'epv', 'hAcc', 'vAcc', 'lat', 'lon', 'latitude', 'longitude', 'cn0_mean_dbhz', 'cn0_matched_drop_db', 'cn0_drop_fraction', 'raw_hex'}:
                 failures.append(name + ': receiver observation columns are excluded')
         if p.suffix.lower() in {'.png', '.jpg', '.jpeg'}:
             continue

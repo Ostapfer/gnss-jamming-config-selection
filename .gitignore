@@ -67,3 +67,13 @@ data/private/
 !validation/**/results/*.csv
 !validation/**/diagnostics/*.csv
 !validation/**/assessment/*.csv
+
+# Native receiver frames, derived observations and private run workspaces
+*.sbf
+*.SBF
+*.jsonl
+*.ndjson
+studies/**/local/
+studies/**/runs/
+studies/**/inputs/
+studies/**/models/

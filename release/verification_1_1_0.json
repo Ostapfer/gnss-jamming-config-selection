@@ -1,0 +1,15 @@
+{
+  "version": "1.1.0",
+  "existing_branch_unit_tests": 63,
+  "decoder_preparation_unit_tests": 26,
+  "raw_input_hash_matches": 6,
+  "prepared_stream_hash_matches": 6,
+  "selected_model_hash_matches": 4,
+  "accelerated_integration": "PASS; smoke_lowCPU_RF; integration only; no resource claim",
+  "aggregate_csv_parity": "all parsed values unchanged",
+  "executed_scientific_source_parity": "PASS",
+  "raw_data_distributed": false,
+  "model_weights_distributed": false,
+  "public_file_set_gate": "PASS",
+  "new_scientific_measurements": false
+}
